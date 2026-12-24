@@ -51,20 +51,6 @@ Professional-grade code editing environment powered by VS Code's Monaco Editor.
 
 ---
 
-## AI Chat Assistant
-![AI Assistant](ai-chat.png)
-Intelligent coding help powered by CodeLlama AI model.
-
-**Features Shown**:
-- Real-time chat interface
-- Code block rendering with syntax highlighting
-- Context-aware responses
-- Conversation history
-- Typing indicators
-- Error handling
-- Markdown support
-
----
 
 ## Course Catalog
 ![Courses](courses.png)
@@ -98,34 +84,7 @@ Interactive coding challenges with instant feedback.
 
 ---
 
-## User Profile
-![Profile](profile.png)
-Personalized user profile with achievements and statistics.
 
-**Features Shown**:
-- User avatar and bio
-- Badge collection
-- Achievement showcase
-- Learning statistics
-- Contribution graph
-- Technology expertise levels
-
----
-
-## Lesson View
-![Lesson](lesson.png)
-Interactive lesson interface with rich content and code examples.
-
-**Features Shown**:
-- Markdown content rendering
-- Syntax-highlighted code blocks
-- Copy-to-clipboard functionality
-- Navigation between lessons
-- Completion tracking
-- Bookmark functionality
-- Next lesson suggestion
-
----
 
 ## Mobile Responsive
 ![Mobile View](mobile.png)

@@ -2,7 +2,7 @@
 
 ## Overview
 
-HTMLCamp is built on a modern three-tier architecture that separates presentation, business logic, and data storage while integrating AI capabilities through a microservice approach.
+HTMLCamp is built on a modern three-tier architecture that separates presentation, business logic, and data storage and calls CodeLlama through the Hugging Face API for the assistant. The separate Python AI service shown below is planned, not built.
 
 ## Architecture Diagram
 
@@ -11,7 +11,7 @@ HTMLCamp is built on a modern three-tier architecture that separates presentatio
 │                     CLIENT LAYER                             │
 │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
 │  │   Browser    │  │    Mobile    │  │   Tablet     │      │
-│  │  (Desktop)   │  │   (Phone)    │  │   (\)     │      │
+│  │  (Desktop)   │  │   (Phone)    │  │  (Browser)   │      │
 │  └──────┬───────┘  └──────┬───────┘  └──────┬───────┘      │
 └─────────┼──────────────────┼──────────────────┼─────────────┘
           │                  │                  │
@@ -28,7 +28,7 @@ HTMLCamp is built on a modern three-tier architecture that separates presentatio
 │  └────────────────┬───────────────────────────────────────┘  │
 │                   │                                           │
 │  ┌────────────────▼──────────────┐  ┌────────────────────┐  │
-│  │     PHP Application            │  │   AI Microservice  │  │
+│  │     PHP Application            │  │ AI service (plan)  │  │
 │  │  ┌──────────────────────────┐ │  │                    │  │
 │  │  │   Presentation Layer     │ │  │   Python FastAPI   │  │
 │  │  │  - Views (HTML/CSS)      │ │  │   - CodeLlama      │  │
@@ -118,7 +118,7 @@ HTMLCamp is built on a modern three-tier architecture that separates presentatio
 - Query caching
 - Optimistic locking for concurrent updates
 
-### 4. AI Microservice
+### 4. AI Microservice (planned)
 
 **Technologies**: Python 3.11, FastAPI, ChromaDB
 
@@ -165,7 +165,7 @@ HTMLCamp is built on a modern three-tier architecture that separates presentatio
    ↓
 5. If not cached:
    a. Extract lesson context
-   b. Call Python AI service
+   b. Call the Hugging Face API
    c. AI processes with CodeLlama
    d. Generate response
    ↓

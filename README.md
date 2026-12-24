@@ -1,11 +1,6 @@
-# HTMLCamp
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="HTMLCamp. Learn web development with a code editor next to every lesson. PHP, MySQL, JavaScript."></picture>
 
 > A live full-stack learning platform with course content, an in-browser Monaco editor, progress analytics, and a scoped lesson-aware assistant.
-
-![Portfolio case study](https://img.shields.io/badge/status-portfolio_case_study-5cf2c1?labelColor=0a0e14)
-![Live demo](https://img.shields.io/badge/live-demo-5cf2c1?labelColor=0a0e14)
-![Backend](https://img.shields.io/badge/backend-PHP_8.2-5cf2c1?labelColor=0a0e14)
-![Database](https://img.shields.io/badge/database-MySQL_8.0-5cf2c1?labelColor=0a0e14)
 
 ## Case file
 
@@ -14,6 +9,14 @@
 HTMLCamp is a self-paced course platform for HTML, CSS, JavaScript, PHP, Python, React, Node, SQL, and Git. A learner can browse a course, read a lesson, run code beside the explanation, ask a context-aware question, and track progress through points, badges, and streaks.
 
 This repository is a **portfolio mirror**. The complete application source is private; the public material documents architecture, security decisions, live behavior, screenshots, and selected illustrative patterns.
+
+## What it looks like
+
+![HTMLCamp home page](screenshots/homepage.png)
+
+| Code editor | Exercises |
+|:--:|:--:|
+| ![Code editor with a live preview](screenshots/editor.png) | ![List of exercises with difficulty levels](screenshots/exercises.png) |
 
 ## What I built
 
@@ -105,3 +108,7 @@ The complete PHP, JavaScript, database, deployment, and configuration source is 
 - [Portfolio](https://y-zahidi.github.io)
 - [GitHub profile](https://github.com/y-zahidi)
 - [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/)
+
+---
+
+<sub>**More software and data:** [Rabat Cultural Website](https://github.com/y-zahidi/Rabat-Cultural-Website) · [eduflow-lms](https://github.com/y-zahidi/eduflow-lms) · [FacturationPro](https://github.com/y-zahidi/FacturationPro-Enterprise) · [Water Stress Morocco](https://github.com/y-zahidi/water-stress-morocco-analytics) · [Linux MOTD Dashboard](https://github.com/y-zahidi/linux-motd-dashboard-showcase) · [everything else](https://github.com/y-zahidi)</sub>
