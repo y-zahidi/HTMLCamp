@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/zellige/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/banner-dark.svg"><img src="assets/zellige/banner-light.svg" width="100%" alt="HTMLCamp. Learn web development with a code editor next to every lesson. PHP, MySQL, JavaScript."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/map/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/map/banner-dark.svg"><img src="assets/map/banner-light.svg" width="100%" alt="HTMLCamp. Learn web development with a code editor next to every lesson. PHP, MySQL, JavaScript."></picture>
 
 > A live full-stack learning platform with course content, an in-browser Monaco editor, progress analytics, and a scoped lesson-aware assistant.
 
